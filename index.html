@@ -414,7 +414,7 @@ function renderContent(){
           ${(!ex.supersetWith&&(rt||ex.warmup||ex.topSet))?`<div class="ex-rest">${rt?`⏱ ${rt} rest`:''}${ex.warmup?`<span class="warmup-badge">🔥 Warm-Up</span>`:''}${ex.topSet?`<span class="topset-badge">Top Set</span>`:''}</div>`:''}
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0;gap:2px">
-          <div class="ex-badge">${ex.sets}×${ex.reps}</div>
+          <div class="ex-badge">${ex.sets}×${/^\d+\s*-\s*\d+$/.test(ex.reps.toString())?ex.reps.toString().split("-").pop().trim():ex.reps}</div>
           ${ll?`<div class="load-lbl" style="color:${ll.c}">${ll.text}</div>`:''}
         </div>
       </div>`;
