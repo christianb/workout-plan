@@ -165,10 +165,10 @@ const SCHEDULE=[
 const DAY_TYPES=['Push','Rest','Pull','Rest','Legs','Rest','Arms','Rest'];
 
 const MUSCLES=[
-  {name:"Chest",    color:"#185FA5", days:[2,0,0,0,1,0,0,0]},
-  {name:"Shoulders",color:"#3B6D11", days:[2,0,0,0,1,0,0,0]},
-  {name:"Triceps",  color:"#534AB7", days:[1,0,1,0,1,0,2,0]},
-  {name:"Biceps",   color:"#534AB7", days:[1,0,1,0,1,0,2,0]},
+  {name:"Chest",    color:"#185FA5", days:[2,0,0,0,0,0,0,0]},
+  {name:"Shoulders",color:"#3B6D11", days:[2,0,0,0,0,0,0,0]},
+  {name:"Triceps",  color:"#534AB7", days:[1,0,1,0,0,0,2,0]},
+  {name:"Biceps",   color:"#534AB7", days:[1,0,1,0,0,0,2,0]},
   {name:"Back",     color:"#185FA5", days:[0,0,2,0,0,0,1,0]},
   {name:"Abs",      color:"#993C1D", days:[2,0,2,0,2,0,2,0]},
   {name:"Forearms", color:"#854F0B", days:[0,0,0,0,0,0,2,0]},
@@ -276,7 +276,7 @@ const W={
     ],
     cardio:"Treadmill · 20 min · 125–130bpm"},
 
-  4:{title:"Legs",duration:"~2h 25min",focus:["Legs","Shoulders","Chest","Biceps","Triceps","Abs"],warmup:"Stepper · 5 min",
+  4:{title:"Legs",duration:"~1h 50min",focus:["Legs","Abs"],warmup:"Stepper · 5 min",
     sections:[
       {name:"Quads & glutes",color:"#185FA5",ex:[
         {name:"Seated leg extension (partial ROM)",sets:2,reps:"15-20",note:"kneecap-friendly primer — partial ROM only, ~90°→30° (skip the deep bend where patellofemoral compression peaks); light load, high reps, controlled, never near failure — stop if it reproduces the pain"},
@@ -292,18 +292,6 @@ const W={
         {name:"Inner adductor workout",sets:3,reps:"12-15",rest:"45s"},
         {name:"Leg abduction with machine",sets:3,reps:"12-15",rest:"45s"},
         {name:"Seated calf raises",sets:3,reps:"15-20",rest:"45s",note:"soleus — knee flexed; different head from the standing version"},
-      ]},
-      {name:"Shoulders (light)",color:"#3B6D11",ex:[
-        {name:"Seated Arnold press",sets:2,reps:"12-15",note:"rotational press — trains all three delt heads through full arc"},
-        {name:"One-arm cable lateral raise",sets:2,reps:"12-15",note:"2nd weekly side delt hit — constant cable tension, different stimulus from Push day's machine version"},
-        {name:"Machine reverse fly",sets:2,reps:"12-15",note:"2nd rear delt hit per cycle — offsets the day's pressing volume; first cut if this day runs long again"},
-      ]},
-      {name:"Chest (light)",color:"#185FA5",ex:[
-        {name:"Horizontal barbell bench press",sets:2,reps:"12-15",note:"light, technique-focused — 2nd weekly practice rep for the lift, standard grip (wrist-safer than close grip), well-rested from Push day"},
-      ]},
-      {name:"Arms (light)",color:"#534AB7",ex:[
-        {name:"Seated hammer curl",sets:2,reps:"12-15",note:"pump only — different from Arms day exercises, never near failure; dumbbell pair shared with the triceps extension, one station",supersetWith:"Standing dumbbell triceps extension",supersetRole:"first"},
-        {name:"Standing dumbbell triceps extension",sets:2,reps:"12-15",note:"pump only — different from Arms day exercises, never near failure",supersetWith:"Seated hammer curl",supersetRole:"second"},
       ]},
       {name:"Abs",color:"#993C1D",ex:[
         {name:"Abdominal crunch (machine assisted)",sets:3,reps:"12-15",rest:"45s",note:"flexion"},
@@ -591,7 +579,7 @@ function renderContent(){
         </table>
         <div style="margin-top:12px;padding:10px 12px;background:var(--surface2);border-radius:var(--radius-sm)">
           <div style="font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Key rule — Arms day (D7)</div>
-          <p style="font-size:12px;color:var(--text2);line-height:1.5">D7 is your only true growth session. D1, D3 and D5 arm work is pump/maintenance only. If the light sessions start feeling hard, the weight is too high — drop it immediately.</p>
+          <p style="font-size:12px;color:var(--text2);line-height:1.5">D7 is your only true growth session. D1 and D3 arm work is pump/maintenance only. If the light sessions start feeling hard, the weight is too high — drop it immediately.</p>
         </div>
         <div style="margin-top:8px;padding:10px 12px;background:var(--surface2);border-radius:var(--radius-sm)">
           <div style="font-size:11px;font-weight:700;color:#0F8B8D;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Supersets</div>
